@@ -1,0 +1,38 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Local user / machine
+*.user
+*.userprefs
+*-Debug.uproject
+*-DebugGame.uproject
+Config/DefaultEditorPerProjectUserSettings.ini
+Config/User*.ini
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large local caches (keep Content source assets)
+*.log
+crash_info_*.txt
